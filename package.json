@@ -16,7 +16,7 @@
     "deploy:rules": "firebase deploy --only firestore:rules,firestore:indexes"
   },
   "dependencies": {
-    "firebase": "13.4.0",
+    "firebase": "13.5.0",
     "highlight.js": "11.12.0",
     "simple-markdown": "^0.7.3",
     "vue": "3.5.47",
@@ -24,13 +24,13 @@
   },
   "devDependencies": {
     "@firebase/rules-unit-testing": "^6.0.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@vitejs/plugin-vue": "6.1.1",
-    "cypress": "^16.5.0",
-    "firebase-tools": "^15.38.1",
+    "cypress": "^16.5.1",
+    "firebase-tools": "^15.39.0",
     "start-server-and-test": "^3.0.13",
     "typescript": "~6.0.3",
-    "vite": "8.4.1",
-    "vue-tsc": "3.3.14"
+    "vite": "8.4.2",
+    "vue-tsc": "3.4.1"
   }
 }
